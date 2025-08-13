@@ -3,9 +3,9 @@ spring:
     name: FitNexus AI
   
   datasource:
-    url: jdbc:mysql://localhost:3306/fitnexus_ai?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    url: jdbc:mysql://localhost:3306/fitnexus?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
     username: root
-    password: password
+    password: root
     driver-class-name: com.mysql.cj.jdbc.Driver
   
   jpa:
